@@ -50,9 +50,12 @@ const APPS = [
     bgTone: "dark",
     bgPos: "right center",
     description:
-      "VALORANT の縛りプレイと罰ゲームを、ボタン1つで抽選する非公式ファンツール。王道の縛りのほか、エージェント・武器・スキル禁止などを細かく決めるカスタム縛りも。10人までランクつきで登録してチーム分けができ、部屋を作るとホストが引いた結果をみんなの画面に同時に出せる。",
+      "VALORANT とオーバーウォッチの縛りプレイと罰ゲームを、ボタン1つで抽選する非公式ファンツール。王道の縛りのほか、エージェント・ヒーロー・武器・スキル禁止などを細かく決めるカスタム縛りも。10人までランクつきで登録してチーム分けができ、部屋を作るとホストが引いた結果をみんなの画面に同時に出せる。",
     tags: ["Cloudflare Workers", "Durable Objects", "縛りプレイ"],
-    links: [{ label: "縛りを引く", url: "https://9qu1.com/shibari-gacha/valorant/" }],
+    links: [
+      { label: "VALORANT", url: "https://9qu1.com/shibari-gacha/valorant/" },
+      { label: "オーバーウォッチ", url: "https://9qu1.com/shibari-gacha/overwatch/" },
+    ],
   },
   {
     name: "ユメアワセ",
