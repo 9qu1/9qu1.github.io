@@ -41,6 +41,20 @@ const APPS = [
 
   /* ---------- 2026年11月 ---------- */
   {
+    name: "縛りガチャ",
+    category: "tool",
+    emoji: "🎲",
+    icon: "img/icons/shibari-gacha.webp",
+    size: "",
+    bg: "img/bg/shibari-gacha.webp",
+    bgTone: "dark",
+    bgPos: "right center",
+    description:
+      "VALORANT の縛りプレイと罰ゲームを、ボタン1つで抽選する非公式ファンツール。王道の縛りのほか、エージェント・武器・スキル禁止などを細かく決めるカスタム縛りも。10人までランクつきで登録してチーム分けができ、部屋を作るとホストが引いた結果をみんなの画面に同時に出せる。",
+    tags: ["Cloudflare Workers", "Durable Objects", "縛りプレイ"],
+    links: [{ label: "縛りを引く", url: "https://9qu1.com/shibari-gacha/valorant/" }],
+  },
+  {
     name: "ユメアワセ",
     category: "game",
     emoji: "🕯️",
