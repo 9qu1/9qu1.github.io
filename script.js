@@ -50,13 +50,14 @@ const APPS = [
     bgTone: "dark",
     bgPos: "right center",
     description:
-      "VALORANT・オーバーウォッチ・スプラトゥーン3・麻雀の縛りプレイと、負けた人がやる罰ゲームを、ガチャガチャを回して抽選する遊び用ツール。王道の縛りのほか、エージェント・ヒーロー・ブキ・役などを細かく決めるカスタム縛りも。10人までランクつきで登録してチーム分けができ、部屋を作るとホストが引いた結果をみんなの画面に同時に出せる。",
+      "VALORANT・オーバーウォッチ・スプラトゥーン3・麻雀・Apex Legends の縛りプレイと、負けた人がやる罰ゲームを、ガチャガチャを回して抽選する遊び用ツール。王道の縛りのほか、エージェント・ヒーロー・ブキ・役・レジェンドなどを細かく決めるカスタム縛りも。10人までランクつきで登録してチーム分けができ、部屋を作るとホストが引いた結果をみんなの画面に同時に出せる。",
     tags: ["Cloudflare Workers", "Durable Objects", "縛りプレイ"],
     links: [
       { label: "VALORANT", url: "https://9qu1.com/shibari-gacha/valorant/" },
       { label: "オーバーウォッチ", url: "https://9qu1.com/shibari-gacha/overwatch/" },
       { label: "スプラトゥーン3", url: "https://9qu1.com/shibari-gacha/splatoon/" },
       { label: "麻雀", url: "https://9qu1.com/shibari-gacha/mahjong/" },
+      { label: "Apex Legends", url: "https://9qu1.com/shibari-gacha/apex/" },
     ],
   },
   {
