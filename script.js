@@ -39,6 +39,21 @@ const APPS = [
     links: [{ label: "予定を見る", url: "https://9qu1.com/schedule/" }],
   },
 
+  /* ---------- 2026年12月 ---------- */
+  {
+    name: "盤面ボード",
+    category: "tool",
+    emoji: "🗺️",
+    size: "",
+    bg: "img/bg/amongus-board.webp",
+    bgTone: "dark",
+    bgPos: "right center",
+    description:
+      "Among Us の会議中に盤面を整理するメモ帳。エアシップの地図にクルーや死体を置き、色ペンで経路を引ける。マッド否定・緊急ボタンの残り・会議の結果も残せて、過去の試合も見返せる。非公式のファンツール。",
+    tags: ["JavaScript", "Among Us", "非公式ファンツール"],
+    links: [{ label: "使ってみる", url: "https://9qu1.com/amongus-board/" }],
+  },
+
   /* ---------- 2026年11月 ---------- */
   {
     name: "縛りガチャ",
