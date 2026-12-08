@@ -699,18 +699,6 @@ const APPS = [
     links: [],
   },
   {
-    name: "Among Us 盤面メモ オーバーレイ",
-    category: "tool",
-    emoji: "📋",
-    size: "",
-    status: "公開中止中",
-    description:
-      "プレイ中の画面の上に常時表示できる手動入力式の盤面整理ツール。メモリ読み取りなしの「メモ帳の進化版」なので規約面でも安全。",
-    note: "PCで動かす実行ファイルのため一般公開はしていません。使いたい方は個別にご連絡ください。",
-    tags: ["Node.js", "オーバーレイ"],
-    links: [],
-  },
-  {
     name: "Twitterダウンローダー",
     category: "extension",
     emoji: "💾",
