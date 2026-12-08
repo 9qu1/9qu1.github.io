@@ -41,7 +41,7 @@ const APPS = [
 
   /* ---------- 2026年12月 ---------- */
   {
-    name: "盤面ボード",
+    name: "AmongUs盤面整理ボード",
     category: "tool",
     emoji: "🗺️",
     size: "",
