@@ -41,6 +41,20 @@ const APPS = [
 
   /* ---------- 2026年12月 ---------- */
   {
+    name: "コレオマエ",
+    category: "game",
+    emoji: "🔢",
+    icon: "img/icons/koreomae.webp",
+    size: "",
+    bg: "img/bg/koreomae.webp",
+    bgTone: "dark",
+    bgPos: "center top",
+    description:
+      "Discord で雑談しながら、画面は最後まで囚人番号だけで動く正体当てゲーム。絵・匿名の質問・駆け引き・3D の陣取りやかくれんぼの結果が番号つきで出るので、クセを見抜いて「これお前だろ！」。コインで手がかりを買ったり、いつでも告発したりできる。最後に全員の正体を1人ずつ発表。3〜8人。",
+    tags: ["Cloudflare Workers", "Durable Objects", "Three.js", "正体当て"],
+    links: [{ label: "遊んでみる", url: "https://9qu1.com/koreomae/" }],
+  },
+  {
     name: "AmongUs盤面整理ボード",
     category: "tool",
     emoji: "🗺️",
