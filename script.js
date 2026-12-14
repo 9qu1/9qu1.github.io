@@ -41,7 +41,7 @@ const APPS = [
 
   /* ---------- 2026年12月 ---------- */
   {
-    name: "コレオマエ",
+    name: "囚人番号X",
     category: "game",
     emoji: "🔢",
     icon: "img/icons/koreomae.webp",
