@@ -41,6 +41,20 @@ const APPS = [
 
   /* ---------- 2026年12月 ---------- */
   {
+    name: "灯し鬼",
+    category: "game",
+    emoji: "💡",
+    icon: "img/icons/tomoshioni.webp",
+    size: "",
+    bg: "img/bg/tomoshioni.webp",
+    bgTone: "dark",
+    bgPos: "right center",
+    description:
+      "真っ暗な廃校・廃病院で、4人が消えた明かりを直し、1人の鬼が追いかける一人称3Dのオンライン鬼ごっこ。明かりを5つ直して外へ逃げれば修理側の勝ち。鬼は追うほど速くなり、つかまえるたびに力をえらぶ。鬼は般若・霞・影縫・剛羅・鎖縛の5体から。ライトで照らすと鬼はひるむ。足りない人数はコンピュータが入るので、1人から5人まで。",
+    tags: ["Cloudflare Workers", "Durable Objects", "Three.js", "ホラー鬼ごっこ"],
+    links: [{ label: "遊んでみる", url: "https://9qu1.com/tomoshioni/" }],
+  },
+  {
     name: "囚人番号X",
     category: "game",
     emoji: "🔢",
